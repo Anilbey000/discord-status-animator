@@ -4,7 +4,7 @@ status = [
     '🐍 Les vrais amis se font rares, donc ton hypocrisie me fait rire - N.I',
     '🩸 Peu de frères, beaucoup de figurants - N.I',
     '💎 +300 singles certifiés - N.I',
-    '💸 Promotion immobilière, ça rachète 1 étage - N.I',
+    '💸 Promotion immobilière, ça rachète l étage - N.I',
     '🥱 Je men bats les couilles, je marque même de la main tant que je vous la mets - N.I',
     '🥷 Je fais ce que j aime, pas ce qu on me dis - N.I',
     '👑 BDVONTOP',
