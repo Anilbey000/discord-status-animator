@@ -47,7 +47,7 @@ try:
             print(r.status_code, texte)
             success = 200 <= r.status_code < 300
             notify(
-                '🔄・STATUS ANIMATOR' if success else '🔴・ERREUR STATUS',
+                '🔄・STATUS ANIMATION' if success else '🔴・ERREUR STATUS',
                 'Statut mis à jour.' if success else 'La mise à jour a échoué.',
                 0x57F287 if success else 0xED4245,
                 [
