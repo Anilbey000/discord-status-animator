@@ -9,5 +9,6 @@ status = [
     '🥷 Je fais ce que j aime, pas ce qu on me dis - N.I',
     '👑 JEFE',
     '🏴 #FPVS',
+    '🏴 #ANTS',
     '🧨 20, 21, 22 et 23 avril 2028'
 ]
