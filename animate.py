@@ -23,7 +23,7 @@ def notify(title, description, color, fields=None):
     }
     try:
         response = requests.post(url, json={
-            'username': 'BDV Status Animator',
+            'username': 'BDV Status Animation',
             'embeds': [embed],
             'allowed_mentions': {'parse': []},
         }, timeout=10)
@@ -32,7 +32,7 @@ def notify(title, description, color, fields=None):
     except requests.RequestException:
         print('Webhook indisponible', flush=True)
 
-notify('🟢・DÉMARRAGE', 'Status Animator démarré.', 0x57F287)
+notify('🟢・DÉMARRAGE', 'Status Animation démarré.', 0x57F287)
 
 try:
     while True:
