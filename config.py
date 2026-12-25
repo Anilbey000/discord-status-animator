@@ -10,5 +10,6 @@ status = [
     '👑 JEFE',
     '🏴 #FPVS',
     '🏴 #ANTS',
+    '🩸 CBD MON FRERE ALVALM - BDV',
     '🧨 20, 21, 22 et 23 avril 2028'
 ]
