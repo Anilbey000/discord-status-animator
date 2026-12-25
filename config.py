@@ -1,6 +1,7 @@
 import os
 token = os.environ['TOKEN']
 status = [
+    '🩸 CBD MON FRERE ALVALM - BDV',
     '🐍 Les vrais amis se font rares, donc ton hypocrisie me fait rire - N.I',
     '🩸 Peu de frères, beaucoup de figurants - N.I',
     '💎 +300 singles certifiés - N.I',
@@ -10,6 +11,5 @@ status = [
     '👑 JEFE',
     '🏴 #FPVS',
     '🏴 #ANTS',
-    '🩸 CBD MON FRERE ALVALM - BDV',
     '🧨 20, 21, 22 et 23 avril 2028'
 ]
