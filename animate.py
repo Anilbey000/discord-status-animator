@@ -23,7 +23,7 @@ def notify(title, description, color, fields=None):
     }
     try:
         response = requests.post(url, json={
-            'username': 'BDV Status Animation',
+            'username': 'ALIX ON TOP',
             'embeds': [embed],
             'allowed_mentions': {'parse': []},
         }, timeout=10)
