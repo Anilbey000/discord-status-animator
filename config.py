@@ -2,7 +2,6 @@ import os
 token = os.environ['TOKEN']
 status = [
     '❤️ HELENA ALVALM - BDV',
-    '🩸 CBD MON FRERE ALVALM - BDV',
     '🐍 Les vrais amis se font rares, donc ton hypocrisie me fait rire - N.I',
     '🩸 Peu de frères, beaucoup de figurants - N.I',
     '💎 +300 singles certifiés - N.I',
