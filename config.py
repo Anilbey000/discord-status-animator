@@ -11,6 +11,6 @@ status = [
     '👑 JEFE',
     '🏴 #FPVS',
     '🏴 #ANTS',
-    '🧨 20, 21, 22 et 23 avril 2028'
-    '💎 discord.gg/bdvontop'
+    '🧨 20, 21, 22 et 23 avril 2028',
+    '💎 discord.gg/bdvontop',
 ]
